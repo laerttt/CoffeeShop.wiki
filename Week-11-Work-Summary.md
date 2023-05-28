@@ -1,0 +1,1 @@
+This week we expanded on the functional requirements of the project and created a comprehensive list of the requirements. Each requirement has its own priority level, where 1 is considered essential for the project, 2 is considered useful and important and 3 is considered nice to have.
