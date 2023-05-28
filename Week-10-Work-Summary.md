@@ -1,0 +1,1 @@
+This week we added the first functional requirements and updated the use case diagrams to include how different users levels react with other user levels based on the action taken.
