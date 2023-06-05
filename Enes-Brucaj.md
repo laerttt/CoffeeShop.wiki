@@ -1,0 +1,1 @@
+Created use state diagrams, finished requirements until domain, constantly updated documentation.docx
